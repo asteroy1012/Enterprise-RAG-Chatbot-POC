@@ -1,0 +1,8 @@
+[server]
+# Listen on this computer only. The default (all interfaces) makes the chatbot, and the company data
+# behind it, reachable from other devices on the network.
+address = "127.0.0.1"
+headless = true
+
+[browser]
+gatherUsageStats = false

@@ -1,0 +1,22 @@
+.venv/
+__pycache__/
+*.pyc
+
+# Data: the Microsoft Power BI sample workbooks may only be used "for internal reference purposes",
+# so they are downloaded by src/prepare_data.py instead of being redistributed here. Everything in
+# data/raw is generated from them (python -m src.prepare_data && python -m src.generate_docs).
+data/source/
+data/raw/
+
+# Generated at ingestion time
+data/chroma/
+data/warehouse.db
+data/manifest.json
+
+# Evaluation outputs
+evaluation/results*.json
+evaluation/*log*.txt
+
+# Local tooling
+.claude/
+.env

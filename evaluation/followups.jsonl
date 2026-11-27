@@ -1,0 +1,12 @@
+{"name": "metric kept: separations", "turns": ["Which business unit had the most turnover in 2014?", "give me quarter wise separations for that one"], "must": [["separations"], ["21", "Raquel Kaup"]]}
+{"name": "metric kept: sales for a workforce region", "turns": ["Which region had the highest turnover in 2014?", "give me quarter sales for that one"], "must": [["sales"], ["Northwest"]], "must_not": ["turnover"]}
+{"name": "ordinal reference", "turns": ["Which 5 stores had the highest sales from January to August 2014?", "quarter wise split for the first one"], "must": [["Charleston Fashions Direct"], ["sales"]]}
+{"name": "pronoun: his district", "turns": ["Who is the District Manager of FD - District #4?", "How did his district do in Q2 2014?"], "must": [["District #4", "Andrew Ma"], ["Q2"]], "must_not": ["pipeline"]}
+{"name": "elliptical: and in 2013", "turns": ["What was the company's annual employee turnover in 2014?", "And in 2013?"], "must": [["2013"], ["turnover"]]}
+{"name": "version switch", "turns": ["What bonus does a District Manager get for 2% sales growth under the FY2014 plan?", "What about under the FY2013 plan?"], "must": [["FY2013"], ["2%"], ["bonus"]]}
+{"name": "two-hop chain", "turns": ["Which store had the highest total sales from January to August 2014?", "Which district is it in?", "Who manages that district?"], "must": [["District #2", "Charleston"]]}
+{"name": "filtered follow-up", "turns": ["What is the total pipeline value in the East region?", "How many of those opportunities are in the Finalize stage?"], "must": [["East"], ["Finalize"]]}
+{"name": "topic switch keeps question", "turns": ["Which store had the highest total sales from January to August 2014?", "What is the company's parental leave policy?"], "must": [["parental leave"]], "must_not": ["Charleston"]}
+{"name": "her region", "turns": ["What was the turnover of Raquel Kaup's business unit in 2014?", "What reasons did people give for leaving in her region?"], "must": [["Northwest"]]}
+{"name": "three turns back", "turns": ["Which business unit had the lowest turnover in 2014?", "Which region is it in?", "What was its bad-hire rate in 2014?"], "must": [["97", "Jim Oyama"], ["bad-hire", "bad hire"]]}
+{"name": "comparative follow-up", "turns": ["How did FD - District #2 do in Q1 2014?", "Was that better than Q2?"], "must": [["District #2"], ["Q1"], ["Q2"]]}
